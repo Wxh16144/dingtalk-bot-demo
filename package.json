@@ -1,0 +1,13 @@
+{
+  "name": "dingtalk-bot",
+  "private": true,
+  "scripts": {
+    "start": "tsx app.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "axios": "^1.13.2",
+    "dotenv": "^17.2.3",
+    "tsx": "^4.21.0"
+  }
+}
